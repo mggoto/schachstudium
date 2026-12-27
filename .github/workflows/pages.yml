@@ -35,7 +35,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y stockfish
-          python -m pip install --disable-pip-version-check chess
+          python -m pip install --disable-pip-version-check chess==1.11.2
       - name: Stellungsbewertungen vorberechnen
         run: python scripts/generate_evaluations.py
       - name: Pages vorbereiten
